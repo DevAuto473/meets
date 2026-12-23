@@ -48,5 +48,5 @@ svg{display:block;overflow:visible}
 #m-demo2{align-self:center;background:#000;margin:2px}
 #m-table .bod path,#m-table .bod g{transform-box:initial}.dead>.bod .fc{transition:fill .4s}
 
-#m-me{flex:none;width:100%}
+#m-start{grid-template-columns:minmax(0,1fr)}#m-me{width:100%}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
